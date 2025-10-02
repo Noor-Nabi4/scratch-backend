@@ -4,11 +4,11 @@
   "description": "Backend API for Scratch & Win application",
   "main": "dist/index.js",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "build": "npm run clean && npm run db:generate && tsc",
-    "build:prod": "npm run clean && npm run db:generate && tsc --build --verbose",
+    "dev": "node init && tsx watch src/index.ts",
+    "build": "node init && npm run clean && npm run db:generate && tsc",
+    "build:prod": "node init && npm run clean && npm run db:generate && tsc --build --verbose",
     "clean": "rimraf dist",
-    "start": "node dist/index.js",
+    "start": "node init && node dist/index.js",
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
@@ -57,7 +57,9 @@
   "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node",
-    "testMatch": ["**/__tests__/**/*.test.ts"],
+    "testMatch": [
+      "**/__tests__/**/*.test.ts"
+    ],
     "collectCoverageFrom": [
       "src/**/*.ts",
       "!src/**/*.d.ts",
@@ -66,4 +68,3 @@
     ]
   }
 }
-

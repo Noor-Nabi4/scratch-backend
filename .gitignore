@@ -57,8 +57,6 @@ jspm_packages/
 .yarn-integrity
 
 # Environment variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -117,7 +115,6 @@ build/
 *.sqlite3
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -139,3 +136,4 @@ coverage/
 # Misc
 *.tgz
 *.tar.gz
+config.bat
